@@ -2,13 +2,8 @@
 
 ### SysSecOps Engieneer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ChifuyuKR&label=Profile views&color=0e75b6&style=flat" alt="ChifuyuKR" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ChifuyuKR" alt="ChifuyuKR" /></a> </p>
 
 - 👨‍💻 All of my projects are available at **[https://kyllianrmkn.fr](https://kyllianrmkn.fr)**
-
-- 📝 I regularly write articles on **[https://chifu.fr](https://chifu.fr)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -22,6 +17,4 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ChifuyuKR&show_icons=true&locale=en&layout=compact" alt="ChifuyuKR" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ChifuyuKR&show_icons=true&locale=en" alt="ChifuyuKR" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ChifuyuKR&" alt="ChifuyuKR" /></p>
 
