@@ -13,10 +13,11 @@ jobs:
       - run: node scripts/build.mjs
         env:
           GH_TOKEN: ${{ github.token }}
+      # The images live alone on the output branch, as a single commit replaced on
+      # every run, so main never receives an automated commit.
       - run: |
-          git add assets
-          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: redraw the control room"
-          git push
+          git add -f assets
+          tree=$(git write-tree --prefix=assets/)
+          git push --force origin "$(git commit-tree "$tree" -m "chore: redraw the control room"):refs/heads/output"

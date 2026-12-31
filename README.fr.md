@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/room-fr-narrow.svg">
-  <img alt="Une pièce au crépuscule, avec une grande fenêtre encadrée de roses donnant sur un jardin. Un ange aux cheveux roux en costume, auréole flottante, est assis, tourné vers trois écrans : Kyllian &quot;Chifuyu&quot; R, SysSecOps, la courbe des contributions sur un an et une liste de services. Un chat est dans une corbeille en polaire sur le bureau, à côté d'une tasse de café fumante." src="assets/room-fr-wide.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/room-fr-narrow.svg">
+  <img alt="Une pièce au crépuscule, avec une grande fenêtre encadrée de roses donnant sur un jardin. Un ange aux cheveux roux en costume, auréole flottante, est assis, tourné vers trois écrans : Kyllian &quot;Chifuyu&quot; R, SysSecOps, la courbe des contributions sur un an et une liste de services. Un chat est dans une corbeille en polaire sur le bureau, à côté d'une tasse de café fumante." src="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/room-fr-wide.svg" width="100%">
 </picture>
 </p>
 
@@ -13,10 +13,10 @@ Je travaille là où se croisent systèmes, sécurité et exploitation : faire t
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/rack-fr-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/rack-fr-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rack-fr-dark-wide.svg">
-  <img alt="Plateforme: Linux, Docker, Kubernetes, Proxmox, Coolify. Réseau: BGP, VXLAN, GRE, IP failover, MikroTik. Sécurité: Sophos, Cloudflare. Cloud: AWS, Vercel, Cloudflare. Supervision: Grafana, Netdata. Données: PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ. Code: Java, Kotlin, JavaScript, TypeScript, npm." src="assets/rack-fr-light-wide.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-fr-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-fr-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-fr-dark-wide.svg">
+  <img alt="Plateforme: Linux, Docker, Kubernetes, Proxmox, Coolify. Réseau: BGP, VXLAN, GRE, IP failover, MikroTik. Sécurité: Sophos, Cloudflare. Cloud: AWS, Vercel, Cloudflare. Supervision: Grafana, Netdata. Données: PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ. Code: Java, Kotlin, JavaScript, TypeScript, npm." src="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-fr-light-wide.svg" width="100%">
 </picture>
 </p>
 
