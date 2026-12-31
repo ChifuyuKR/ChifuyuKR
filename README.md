@@ -1,6 +1,56 @@
-# Hi 👋, I'm Kyllian "Chifuyu" R
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/room-en-narrow.svg">
+  <img alt="A room at dusk with a wide, rose-framed window onto a garden. A red-haired angel in a suit, halo floating above, sits turned towards three monitors showing Kyllian &quot;Chifuyu&quot; R, SysSecOps, a chart of the last year of contributions and a list of services. A cat sits in a fleece bed on the desk, next to a steaming mug of coffee." src="assets/room-en-wide.svg" width="100%">
+</picture>
+</p>
 
-### SysSecOps Engineer
+I work where systems, security and operations meet: running infrastructure, watching it, and keeping the wrong people out of it. Off shift, I write Minecraft mods and datapacks.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/arduino" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=arduino" alt="arduino" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gcp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=gcp" alt="gcp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/grafana" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=grafana" alt="grafana" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/illustrator" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kibana" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kibana/kibana-original.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kotlin" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kotlin" alt="kotlin" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mariadb" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nginx" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nginx" alt="nginx" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/rabbitMQ" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=rabbitmq" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redis" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redis" alt="redis" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sqlite" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite" width="40" height="40"/> </a></p>
+<sub>English · <a href="README.fr.md">Français</a></sub>
+
+## Services in place
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/rack-en-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/rack-en-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rack-en-dark-wide.svg">
+  <img alt="Platform: Linux, Docker, Kubernetes, Proxmox, Coolify. Network: BGP, VXLAN, GRE, IP failover, MikroTik. Security: Sophos, Cloudflare. Cloud: AWS, Vercel, Cloudflare. Monitoring: Grafana, Netdata. Data: PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ. Code: Java, Kotlin, JavaScript, TypeScript, npm." src="assets/rack-en-light-wide.svg" width="100%">
+</picture>
+</p>
+
+## Skills
+
+| Level | Tools |
+| --- | --- |
+| **Expert** | Linux, Docker, Kubernetes, npm, Proxmox, Cloudflare, Grafana |
+| **Intermediate** | AWS, Vercel, Coolify, Netdata, PostgreSQL, MongoDB, MariaDB, Redis, RabbitMQ |
+| **Comfortable** | Java, Kotlin, JavaScript, TypeScript |
+
+**Networking and security:** BGP, VXLAN, GRE, IP failover, MikroTik, Sophos
+
+## Infrastructure and security
+
+**[whatsapp-mcp](https://github.com/ChifuyuKR/whatsapp-mcp)** gives an AI read-only access to your WhatsApp messages, whether that is Claude or a model running at home. It sits behind a Cloudflare Tunnel with Access and an IP rule, so no port is opened on your network. The README also spells out the risks. `JavaScript` `Docker`
+
+**[Chifu-Custom](https://github.com/ChifuyuKR/Chifu-Custom)** is the LinkStack theme behind [chifu.fr](https://chifu.fr). `CSS` `Blade`
+
+## Minecraft
+
+**[Temporality](https://github.com/ChifuyuKR/temporality_datapack_SVL)** is a datapack for a time-travel parkour. The same map exists in the past, the present and the future, 17 blocks apart, and you jump between them by right-clicking an item. `mcfunction`
+
+**[astral-utils](https://astralutils.chifu.fr)** is a mod for the Astral Realms community. It puts a badge on each quest scroll according to its mission and tracks progress on screen. `Java` `private`
+
+<details>
+<summary><b>Runbook: what to do if something breaks</b></summary>
+<br>
+
+1. Check DNS.
+2. Make coffee.
+3. Check DNS again, properly this time.
+4. Ask the cat. It saw everything from its basket.
+
+</details>
+
+<sub>The chart on the left screen uses real data and is redrawn every day. Artwork by <b>Angel_TPI</b>, made for my stream overlays and adapted here (garden, angel, cat, brambles). Halo animation and character cut-out by Claude. <a href="https://openclipart.org/detail/241541/coffee-mug">Mug</a> and <a href="https://openclipart.org/detail/254428/shaded-red-rose">roses on the brambles</a>: Openclipart, CC0.</sub>
