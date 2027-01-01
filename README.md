@@ -16,7 +16,7 @@ I work where systems, security and operations meet: running infrastructure, watc
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-en-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-en-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-en-dark-wide.svg">
-  <img alt="Platform: Linux, Docker, Kubernetes, Proxmox, Coolify. Network: BGP, VXLAN, GRE, IP failover, MikroTik. Security: Sophos, Cloudflare. Cloud: AWS, Vercel, Cloudflare. Monitoring: Grafana, Netdata. Data: PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ. Code: Java, Kotlin, JavaScript, TypeScript, npm." src="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-en-light-wide.svg" width="100%">
+  <img alt="Platform: Linux (Debian, Ubuntu), Docker, Kubernetes, Proxmox, Coolify. Network: BGP, VXLAN, GRE, IP failover, MikroTik, WireGuard, Tailscale, IPsec. Web: Nginx. Security: Cloudflare. Cloud: AWS, Vercel, Cloudflare. Automation: Ansible, Terraform, GitHub Actions, GitLab CI. Monitoring: Grafana, Prometheus, Netdata. Storage: Ceph, ZFS, Proxmox Backup Server. Data: PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ. Code: Java, Kotlin, JavaScript, TypeScript, Python, Bash, Git, npm." src="https://raw.githubusercontent.com/ChifuyuKR/ChifuyuKR/output/rack-en-light-wide.svg" width="100%">
 </picture>
 </p>
 
@@ -24,11 +24,13 @@ I work where systems, security and operations meet: running infrastructure, watc
 
 | Level | Tools |
 | --- | --- |
-| **Expert** | Linux, Docker, Kubernetes, npm, Proxmox, Cloudflare, Grafana |
-| **Intermediate** | AWS, Vercel, Coolify, Netdata, PostgreSQL, MongoDB, MariaDB, Redis, RabbitMQ |
-| **Comfortable** | Java, Kotlin, JavaScript, TypeScript |
+| **Expert** | Linux (Debian, Ubuntu), Docker, Kubernetes, npm, Proxmox, Proxmox Backup Server, Cloudflare, Grafana, Nginx, WireGuard |
+| **Intermediate** | AWS, Vercel, Coolify, GitHub Actions, GitLab CI, Traefik, IPsec, OpenVPN, Prometheus, Netdata, Ceph, ZFS, PostgreSQL, MongoDB, MariaDB, Redis, RabbitMQ |
+| **Comfortable** | Java, Kotlin, JavaScript, TypeScript, Ansible, Terraform, OpenTofu |
 
-**Networking and security:** BGP, VXLAN, GRE, IP failover, MikroTik, Sophos
+**Networking and security:** BGP, VXLAN, GRE, IP failover, MikroTik, Tailscale, Sophos
+
+**Scripting and tools:** Bash, Python, Git
 
 ## Infrastructure and security
 
