@@ -38,7 +38,7 @@ I work where systems, security and operations meet: running infrastructure, watc
 
 ## Personal projects
 
-**[Temporality](https://github.com/ChifuyuKR/temporality_datapack_SVL)** is a datapack for a time-travel parkour. The same map exists in the past, the present and the future, 17 blocks apart, and you jump between them by right-clicking an item. `mcfunction`
+**[Temporality](https://github.com/ChifuyuKR/temporality_datapack_SVL)** is a datapack built for the F4 of season 30 of [Survisland](https://survisland.fr), a French Minecraft survival and strategy game. It is a puzzle and deduction course through time: the same map exists in the past, the present and the future, and you jump between them by right-clicking an item. The repository contains the datapack only: the map remains the property of Survisland and myself. `mcfunction`
 
 **[astral-utils](https://astralutils.chifu.fr)** is a mod for the Astral Realms community. It puts a badge on each quest scroll according to its mission and tracks progress on screen. `Java` `private`
 
