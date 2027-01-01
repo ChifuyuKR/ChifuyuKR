@@ -42,8 +42,6 @@ I work where systems, security and operations meet: running infrastructure, watc
 
 **[astral-utils](https://astralutils.chifu.fr)** is a mod for the Astral Realms community. It puts a badge on each quest scroll according to its mission and tracks progress on screen. `Java` `private`
 
-**[Chifu-Custom](https://github.com/ChifuyuKR/Chifu-Custom)** is the LinkStack theme behind [chifu.fr](https://chifu.fr). `CSS` `Blade`
-
 <details>
 <summary><b>Runbook: a service stops responding</b></summary>
 <br>

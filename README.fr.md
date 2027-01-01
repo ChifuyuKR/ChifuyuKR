@@ -42,8 +42,6 @@ Je travaille là où se croisent systèmes, sécurité et exploitation : faire t
 
 **[astral-utils](https://astralutils.chifu.fr)** est un mod pour la communauté Astral Realms. Il ajoute un badge à chaque parchemin de quête selon sa mission et affiche la progression à l'écran. `Java` `privé`
 
-**[Chifu-Custom](https://github.com/ChifuyuKR/Chifu-Custom)** est le thème LinkStack de [chifu.fr](https://chifu.fr). `CSS` `Blade`
-
 <details>
 <summary><b>Runbook : un service ne répond plus</b></summary>
 <br>
